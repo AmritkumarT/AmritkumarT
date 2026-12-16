@@ -5,7 +5,7 @@
 - 👯 Looking to collaborate on real time projects on Artificial Intelligence
 - 🤔 Assisting & getting assisted with Data Scientist
 - 💬 Ask me about AI, ML, DS, Python ...
-- 📫 How to reach me: https://www.linkedin.com/in/amritkumar-tupsoundarya-ab440a93/
+- 📫 How to reach me: https://www.linkedin.com/in/amritkumar-tupsoundarya/ 
 - 😄 Pronouns: He/Him
 - 🏸 Sports: I play Badminton | National Rifle Shooter.
 - ⚡ Fun facts: I do Calisthenics | Love Dogs | BeatBox | Dance sometimes.
